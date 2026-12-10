@@ -177,6 +177,7 @@ The recent timeline of world models, covering core methods and the release of op
 * WISA: World simulator assistant for physics-aware text-to-video generation [[Paper]](https://neurips.cc/virtual/2025/loc/san-diego/poster/119925) ![](https://img.shields.io/badge/NeurIPS-2025-0077c2)
 * Co-Evolving Latent Action World Models [[Paper]](https://icml.cc/virtual/2026/poster/62210) ![](https://img.shields.io/badge/ICML-2026-0077c2) 
 ### 3D and 4D Observations
+* Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines [[Paper]](https://arxiv.org/abs/2611.11344) [[Code]](https://github.com/tmlr-group/Spatial-Harness) ![](https://img.shields.io/badge/NeurIPS-2026-blue)
 * WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving [[Paper]](https://openreview.net/pdf/121ca339c9e3005a74d06c33ee36cef5432bf0de.pdf) ![](https://img.shields.io/badge/ICLR-2026-0077c2)
 * Geometry Forcing: Marrying Video Diffusion and 3D Representation for Consistent World Modeling [[Paper]](https://openreview.net/forum?id=ULXYZCms41) ![](https://img.shields.io/badge/ICLR-2026-0077c2)
 * Unified 3D Scene Understanding Through Physical World Modeling [[Paper]](https://openreview.net/forum?id=NQq9JLMfNN) ![](https://img.shields.io/badge/ICLR-2026-0077c2)
