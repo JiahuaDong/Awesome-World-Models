@@ -77,6 +77,7 @@ The recent timeline of world models, covering core methods and the release of op
 
 ## Part 1: Reinforcement Learning-Based World Models
 
+* RLB: Look Back: Reinforcement Learning with Counterfactual World Models [[Paper]](https://arxiv.org/abs/2611.29259) ![](https://img.shields.io/badge/arXiv-2026-0077c2)
 * WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control [[Paper]](https://openreview.net/forum?id=mzLOnTb3WH) ![](https://img.shields.io/badge/ICLR-2026-0077c2)
 * HAUWM: Learning to Be Uncertain: Pre-training World Models with Horizon-Calibrated Uncertainty [[Paper]](https://openreview.net/forum?id=pZuZWRuPyi) ![](https://img.shields.io/badge/ICLR-2026-0077c2)
 * Newt: Learning Massively Multitask World Models for Continuous Control [[Paper]](https://arxiv.org/abs/2511.19584) ![](https://img.shields.io/badge/ICLR-2026-0077c2)
@@ -127,6 +128,7 @@ The recent timeline of world models, covering core methods and the release of op
 * cRSSM: Dreaming of many worlds: Learning contextual world models aids zero-shot generalization [[Paper]](https://openreview.net/pdf?id=zHt4K5zX4P) ![](https://img.shields.io/badge/EWRL-2024-0077c2)
 * Adaptive world models: Learning behaviors by latent imagination under non-stationarity $$$ [[Paper]](https://neurips.cc/virtual/2024/104950) ![](https://img.shields.io/badge/NeurIPS-2024-0077c2)
 * PWM: Policy learning with multi-task world models [[Paper]](https://iclr.cc/virtual/2025/poster/28766) ![](https://img.shields.io/badge/ICLR-2025-0077c2)
+* MABL: Bi-Level Latent-Variable World Model for Sample-Efficient Multi-Agent Reinforcement Learning [[Paper]](https://arxiv.org/abs/2304.06011) ![](https://img.shields.io/badge/AAMAS-2024-0077c2)
 
 ## Part 2: Observation-Level Generative World Models
 
