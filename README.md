@@ -156,6 +156,7 @@ The recent timeline of world models, covering core methods and the release of op
 * Dual-Stream Diffusion for World-Model Augmented Vision-Language-Action Model [[Paper]](https://icml.cc/virtual/2026/poster/64447) ![](https://img.shields.io/badge/ICML-2026-0077c2)
 * LIVE: Long-horizon Interactive Video World Modeling [[Paper]](https://icml.cc/virtual/2026/poster/62249) ![](https://img.shields.io/badge/ICML-2026-0077c2)
 * Schema-Guided World Modeling for Understanding Hierarchical Visual Dynamics [[Paper]](https://icml.cc/virtual/2026/poster/65080) ![](https://img.shields.io/badge/ICML-2026-0077c2)
+* Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model [[Paper]](https://arxiv.org/abs/2610.32177) ![](https://img.shields.io/badge/arXiv-2026.10-red)
 * VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model [[Paper]](https://icml.cc/virtual/2026/poster/66169) ![](https://img.shields.io/badge/ICML-2026-0077c2)
 * StableWorld: Towards Stable and Consistent Long Interactive Video Generation [[Paper]](https://arxiv.org/abs/2601.15281) ![](https://img.shields.io/badge/arXiv-2026.01-red)
 * Learning World Models for Interactive Video Generation [[Paper]](https://arxiv.org/abs/2505.21996) ![](https://img.shields.io/badge/arXiv-2025.05-red)
