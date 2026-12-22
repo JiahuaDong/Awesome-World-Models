@@ -157,6 +157,7 @@ The recent timeline of world models, covering core methods and the release of op
 * LIVE: Long-horizon Interactive Video World Modeling [[Paper]](https://icml.cc/virtual/2026/poster/62249) ![](https://img.shields.io/badge/ICML-2026-0077c2)
 * Schema-Guided World Modeling for Understanding Hierarchical Visual Dynamics [[Paper]](https://icml.cc/virtual/2026/poster/65080) ![](https://img.shields.io/badge/ICML-2026-0077c2)
 * VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model [[Paper]](https://icml.cc/virtual/2026/poster/66169) ![](https://img.shields.io/badge/ICML-2026-0077c2)
+* Zero-shot World Models Are Developmentally Efficient Learners [[Paper]](https://arxiv.org/abs/2604.10333) ![](https://img.shields.io/badge/arXiv-2026.04-red)
 * StableWorld: Towards Stable and Consistent Long Interactive Video Generation [[Paper]](https://arxiv.org/abs/2601.15281) ![](https://img.shields.io/badge/arXiv-2026.01-red)
 * Learning World Models for Interactive Video Generation [[Paper]](https://arxiv.org/abs/2505.21996) ![](https://img.shields.io/badge/arXiv-2025.05-red)
 * How Far is Video Generation from World Model: A Physical Law Perspective [[Paper]](https://arxiv.org/abs/2501.09038) ![](https://img.shields.io/badge/ICML-2025-0077c2)
